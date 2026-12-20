@@ -1,0 +1,19 @@
+# nonprofit-tenant-hostnames
+
+> Provision nonprofit tenant hostnames and signed report assets with Python.
+
+## What this repository proves
+
+User outcome: A focused tenant signup workflow with typed inputs and a runnable test.
+Use case: tenant hostname provisioning
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_nonprofit_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
